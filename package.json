@@ -1,0 +1,13 @@
+{
+  "name": "tsslack",
+  "version": "1.0.0",
+  "description": "Slack bot built with @slack/bolt",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.22.0",
+    "dotenv": "^16.4.0"
+  }
+}
